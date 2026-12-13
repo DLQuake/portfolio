@@ -1,4 +1,5 @@
 import { FaReact, FaJsSquare, FaGithub, FaChartLine, FaBitbucket, FaNode, FaGitAlt, FaPython, FaHtml5, FaCss3Alt, FaBootstrap, FaSass, FaWordpress } from "react-icons/fa";
+import { FaLaravel } from "react-icons/fa6";
 import { RiNextjsFill } from "react-icons/ri";
 import { DiZend } from "react-icons/di";
 import { SiChartdotjs, SiPhp, SiEslint, SiGithubpages, SiPandas, SiNumpy, SiPrestashop, SiMarkdown, SiNodemon, SiP5Dotjs, SiSequelize, SiBem, SiBulma, SiExpress, SiNotion, SiFigma, SiFlask, SiJquery, SiMysql, SiNpm, SiPhpmyadmin, SiPostgresql, SiPostman, SiVercel, SiVite, SiElementor } from "react-icons/si";
@@ -31,6 +32,7 @@ export const SkillCategories = [
             { name: "Sequelize", icon: <SiSequelize /> },
             { name: "PHP", icon: <SiPhp />, featured: true },
             { name: "Zend Framework", icon: <DiZend /> },
+            { name: "Laravel", icon: <FaLaravel /> },
         ],
     },
     {

@@ -1,7 +1,7 @@
 {
     "layout": {
         "title": "Dominik Lewczyński",
-        "description": "Welcome to my personal portfolio website, built using Next.js, generated with the Create Next App tool. It showcases my skills, projects, and achievements in web development."
+        "description": "Welcome to my personal portfolio website. It showcases my skills, professional experience, projects, and achievements in web development."
     },
     "NotFound": {
         "title": "404",
@@ -12,14 +12,14 @@
     "HomePage": {
         "WelcomeSection": {
             "Hi": "Hi, I'm",
-            "description": "I build modern and user-friendly web applications with a focus on clean code and great user experiences.",
+            "description": "I am a web developer with experience in building and maintaining websites and online stores. I work with both frontend and backend technologies.",
             "projectsButton": "View My Projects",
             "aboutButton": "Learn More About Me",
             "imageAlt": "Illustration representing software development"
         },
         "IntroduceMeSection": {
             "title": "Let me introduce myself",
-            "content": "Hi! My name is Dominik, and I am passionate about creating modern web applications. I am fascinated by the world of frontend development, and my goal is to continuously improve myself as a skilled Frontend Developer. Every day, I dedicate time to learning in order to stay up-to-date with the latest trends and technological solutions. I love exploring innovative approaches to problem-solving. Besides programming, I am also interested in Astronomy and Aviation.",
+            "content": "Hi! My name is Dominik, and I am a web developer passionate about building modern web applications. I enjoy working with web technologies, exploring new solutions, and continuously improving my skills. Besides programming, I am interested in astronomy and aviation.",
             "learnMore": "Learn More About Me"
         },
         "ConnectWithMeSection": {
@@ -29,15 +29,15 @@
     },
     "AboutPage": {
         "aboutsection": {
-            "title1": "Hello everyone, my name is Dominik!",
-            "title2": "I am a Frontend Developer.",
+            "title1": "Hi, my name is Dominik!",
+            "title2": "I am a Web Developer.",
             "aboutme": {
                 "subtitle": "About Me",
-                "content": "Working in the IT industry for over a year, I am currently developing as a Frontend Developer, focusing on designing, developing and implementing modern, functional and attractive web applications. I graduated with a Master's degree in Computer Science from the University of Warmia and Mazury in Olsztyn with a specialization in \"Data Science in practice\", which taught me how to think analytically and work effectively with data. In my work I focus on realization of goals in a thoughtful and effective manner, collaboration and effective communication within the team, continuous development of technical and non-technical skills and taking on new challenges that support personal and professional development. My ambition is to grow as a Frontend Developer through challenging projects that combine modern technologies with real user needs. I am looking for a company that values innovation, self-improvement and teamwork. I am motivated to gain experience that will allow me to become an expert in the industry."
+                "content": "I am a web developer with experience in building and maintaining web applications and websites. I specialize in web technologies, working across both frontend and backend development. My day-to-day work involves developing WordPress websites, extending PrestaShop stores, and working with applications built using PHP and various frameworks. I focus on thoughtful and efficient problem-solving, clear communication, and continuously improving my technical skills. I enjoy taking on new challenges and contributing to projects that allow me to build solutions addressing real user needs."
             },
             "hobby": {
                 "subtitle": "Hobbies",
-                "content": "Besides my professional interests, I am passionate about new technologies. Additionally, I have an interest in astronomy and aviation. These areas not only intrigue me but also motivate me to continue learning and exploring."
+                "content": "Outside of programming, I am interested in astronomy and aviation. I also enjoy exploring new technologies and following developments in the IT industry."
             }
         },
         "skills": {
@@ -45,22 +45,22 @@
             "Frontend": "Frontend",
             "Backend": "Backend",
             "Databases": "Databases",
-            "Tools": "Narzędzia i platformy",
+            "Tools": "Tools and Platforms",
             "DataScience": "Data Science",
             "CMSEcommerce": "CMS & E-commerce",
             "Methodologies": "Methodologies"
         },
         "experience": {
             "title": "Experience",
-            "subtitle": "Places I've worked at and internships I've completed",
+            "subtitle": "Companies where I have gained professional experience",
             "items": [
                 {
-                    "date": "May 2025 – Current",
+                    "date": "May 2025 – Present",
                     "role": "PHP Developer",
                     "company": "BigCom Sp. z o.o.",
                     "url": "https://bigcom.pl/",
                     "logo": "/images/logos/bigcom.png",
-                    "description": "Creating and developing websites based on the WordPress platform. Designing and implementing custom plugins for the PrestaShop platform. Debugging and optimizing existing solutions. Updating and modernizing websites in accordance with the latest standards. Implementing website projects based on graphic designs created in Figma. Collaborating with the graphic design and UX/UI teams to align functionality with the project’s vision. Documenting completed work and preparing user manuals.",
+                    "description": "Developing WordPress websites based on Figma designs. Developing and customizing PrestaShop stores, including creating and modifying plugins. Integrating online stores with wholesalers. Maintaining and extending e-commerce applications built with Zend Framework, as well as working on a store based on Laravel. Debugging and optimizing existing solutions.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -69,6 +69,7 @@
                         "jQuery",
                         "PHP",
                         "Zend Framework",
+                        "Laravel",
                         "WordPress",
                         "PrestaShop",
                         "Elementor",
@@ -84,7 +85,7 @@
                     "company": "Soft-Fusion",
                     "url": "https://softfusion.pl/",
                     "logo": "/images/logos/softfusion.svg",
-                    "description": "Creating WordPress sites based on a design received in Figma. Creating WordPress sites using a ready-made template.",
+                    "description": "Developing WordPress websites based on designs provided in Figma. Creating WordPress websites using pre-built themes and templates.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -98,12 +99,12 @@
                     ]
                 },
                 {
-                    "date": "September 2022",
-                    "role": "Apprentice",
+                    "date": "September 2022 - September 2022",
+                    "role": "Trainee",
                     "company": "Soft-Fusion",
                     "url": "https://softfusion.pl/",
                     "logo": "/images/logos/softfusion.svg",
-                    "description": "Developing websites using HTML, SASS, and JavaScript based on a Figma design. Creating WordPress sites based on a Figma design. Web application development.",
+                    "description": "Developing websites using HTML, SASS, and JavaScript based on Figma designs. Creating WordPress websites based on provided designs.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -122,7 +123,7 @@
                     "company": "Soft-Fusion",
                     "url": "https://softfusion.pl/",
                     "logo": "/images/logos/softfusion.svg",
-                    "description": "Developing websites using HTML, CSS, and JavaScript based on a design provided in Figma.",
+                    "description": "Developing websites using HTML, CSS, and JavaScript based on designs provided in Figma.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -137,23 +138,23 @@
         },
         "education": {
             "title": "Education",
-            "subtitle": "Schools and universities I attended",
+            "subtitle": "My academic background",
             "empty": "No education information available.",
             "items": [
                 {
                     "date": "February 2023 – September 2024",
-                    "role": "Master of Engineering",
+                    "role": "Master of Engineering (M.Eng.)",
                     "company": "University of Warmia and Mazury in Olsztyn",
                     "url": "https://uwm.edu.pl/",
-                    "description": "Graduated with a Master's degree in Computer Science from the Faculty of Mathematics and Computer Science, specializing in Data Science in Practice.",
+                    "description": "Completed a Master's degree in Computer Science at the Faculty of Mathematics and Computer Science, specializing in Data Science in Practice.",
                     "logo": "/images/education/uwm.png"
                 },
                 {
                     "date": "October 2019 – February 2023",
-                    "role": "Bachelor of Engineering",
+                    "role": "Bachelor of Engineering (B.Eng.)",
                     "company": "University of Warmia and Mazury in Olsztyn",
                     "url": "https://uwm.edu.pl/",
-                    "description": "Graduated with an engineering degree in Computer Science, specializing in General Computer Science.",
+                    "description": "Completed an engineering degree in Computer Science, specializing in General Computer Science.",
                     "logo": "/images/education/uwm.png"
                 },
                 {
@@ -161,42 +162,42 @@
                     "role": "High School Diploma",
                     "company": "Jan III Sobieski School Complex No. 3 in Szczytno",
                     "url": "http://loszczytno.edu.pl/",
-                    "description": "Graduated from a general secondary school with a mathematics and physics specialization.",
+                    "description": "Completed general secondary education with a focus on mathematics and physics.",
                     "logo": "/images/education/zs3szczytno.png"
                 }
             ]
         }
     },
     "ProjectsPage": {
-        "error": "Oops! Looks like the projects have decided to take a break. Come back soon!",
+        "error": "Oops! It looks like the projects have decided to take a break. Come back soon!",
         "title": "My Projects",
-        "subtitle": "Here are a few projects I've worked",
+        "subtitle": "Here are some of the projects I have worked on",
         "github": "View on GitHub",
         "demo": "View Demo"
     },
     "ResumePage": {
         "title": "My Resume",
-        "button": "Download CV",
+        "button": "Download Resume",
         "document": "/documents/Resume/EN/Dominik_Lewczyński_CV.pdf"
     },
     "ContactPage": {
         "title": "Contact",
         "description": "Have a question? Send me a message — I'd be happy to hear from you.",
         "contactform": {
-            "fullname": "Full name",
-            "email": "Email",
+            "fullname": "Full Name",
+            "email": "Email Address",
             "subject": "Subject",
             "message": "Message",
-            "button": "Send a Message",
+            "button": "Send Message",
             "sending": "Sending your message...",
             "success": "Your message has been sent successfully. Thank you for reaching out!",
-            "error": "Something went wrong while sending your message. Please try again."
+            "error": "Failed to send your message. Please try again."
         },
         "contactinformation": {
             "title": "Contact Information",
-            "namesurname": "Name and surname",
-            "email": "Email",
-            "phone": "Phone",
+            "namesurname": "Full Name",
+            "email": "Email Address",
+            "phone": "Phone Number",
             "linkedin": "LinkedIn",
             "github": "GitHub",
             "x": "X"
@@ -204,7 +205,7 @@
     },
     "Navbar": {
         "home": "Home",
-        "about": "About",
+        "about": "About Me",
         "projects": "Projects",
         "resume": "Resume",
         "contact": "Contact"

@@ -1,7 +1,7 @@
 {
     "layout": {
         "title": "Dominik Lewczyński",
-        "description": "Witaj na mojej osobistej stronie portfolio, stworzonej przy użyciu Next.js i wygenerowanej za pomocą narzędzia Create Next App. Prezentuje ona moje umiejętności, projekty i osiągnięcia w dziedzinie tworzenia stron internetowych."
+        "description": "Witaj na mojej osobistej stronie portfolio. Znajdziesz tutaj informacje o moich umiejętnościach, doświadczeniu zawodowym oraz projektach związanych z tworzeniem aplikacji i stron internetowych."
     },
     "NotFound": {
         "title": "404",
@@ -12,32 +12,32 @@
     "HomePage": {
         "WelcomeSection": {
             "Hi": "Cześć, jestem",
-            "description": "Tworzę nowoczesne i intuicyjne aplikacje internetowe, dbając o jakość kodu oraz dobre doświadczenia użytkowników.",
+            "description": "Jestem programistą z doświadczeniem w tworzeniu i rozwijaniu stron internetowych oraz sklepów online. Pracuję zarówno z technologiami frontendowymi, jak i backendowymi.",
             "projectsButton": "Zobacz moje projekty",
             "aboutButton": "Poznaj mnie bliżej",
             "imageAlt": "Ilustracja przedstawiająca programowanie"
         },
         "IntroduceMeSection": {
             "title": "Pozwól, że się przedstawię",
-            "content": "Cześć! Nazywam się Dominik i jestem pasjonatem tworzenia nowoczesnych aplikacji internetowych. Fascynuje mnie świat frontend developmentu, a moim celem jest ciągłe doskonalenie się jako wykwalifikowany Frontend Developer. Każdego dnia poświęcam czas na naukę, aby być na bieżąco z najnowszymi trendami i rozwiązaniami technologicznymi. Uwielbiam odkrywać innowacyjne podejścia do rozwiązywania problemów. Poza programowaniem interesuję się również astronomią i lotnictwem.",
+            "content": "Cześć! Nazywam się Dominik i jestem programistą aplikacji webowych. Interesuję się nowoczesnymi technologiami internetowymi, tworzeniem funkcjonalnych rozwiązań oraz ciągłym rozwijaniem swoich umiejętności. Lubię poznawać nowe technologie i szukać skutecznych sposobów rozwiązywania problemów. Poza programowaniem interesuję się astronomią i lotnictwem.",
             "learnMore": "Poznaj mnie bliżej"
         },
         "ConnectWithMeSection": {
             "title": "Znajdź mnie na",
-            "subtitle": " Zapraszam do kontaktu ze mną"
+            "subtitle": "Zapraszam do kontaktu"
         }
     },
     "AboutPage": {
         "aboutsection": {
-            "title1": "Witam wszystkich, nazywam się Dominik!",
-            "title2": "Jestem Frontend Developerem.",
+            "title1": "Cześć, nazywam się Dominik!",
+            "title2": "Jestem programistą aplikacji webowych.",
             "aboutme": {
                 "subtitle": "O mnie",
-                "content": "Pracując w branży IT od ponad roku, obecnie rozwijam się jako Frontend Developer, skupiając się na projektowaniu, tworzeniu i wdrażaniu nowoczesnych, funkcjonalnych i atrakcyjnych aplikacji webowych. Ukończyłem studia magisterskie na kierunku Informatyka na Uniwersytecie Warmińsko-Mazurskim w Olsztynie na specjalizacji \"Data Science w praktyce\", które nauczyły mnie analitycznego myślenia i efektywnej pracy  z danymi. W swojej pracy stawiam na realizację celów w sposób przemyślany i efektywny, współpracę i skuteczną komunikację w zespole, ciągły rozwój umiejętności technicznych i nietechnicznych oraz podejmowanie nowych wyzwań, które wspierają rozwój osobisty i zawodowy. Moją ambicją jest rozwój jako Frontend Developer poprzez realizację ambitnych projektów, które łączą nowoczesne technologie z rzeczywistymi potrzebami użytkowników. Szukam firmy, która ceni innowacyjność, samodoskonalenie i współpracę zespołową. Jestem zmotywowany do zdobywania doświadczenia, które pozwoli mi stać się ekspertem w branży."
+                "content": "Jestem programistą z doświadczeniem w tworzeniu i rozwijaniu aplikacji oraz serwisów internetowych. Specjalizuję się w technologiach webowych, pracując zarówno po stronie frontendowej, jak i backendowej. Na co dzień zajmuję się tworzeniem stron opartych na WordPressie, rozwijaniem sklepów internetowych na PrestaShop oraz pracą z aplikacjami wykorzystującymi PHP i różne frameworki. W pracy stawiam na przemyślane i efektywne rozwiązywanie problemów, dobrą komunikację oraz ciągłe rozwijanie kompetencji technicznych. Chętnie podejmuję nowe wyzwania i angażuję się w projekty, które pozwalają mi tworzyć rozwiązania odpowiadające na rzeczywiste potrzeby użytkowników."
             },
             "hobby": {
-                "subtitle": "Hobby",
-                "content": "Poza zainteresowaniami zawodowymi pasjonuję się nowymi technologiami. Dodatkowo interesuję się astronomią i lotnictwem. Obszary te nie tylko mnie intrygują, ale także motywują do dalszej nauki i odkrywania."
+                "subtitle": "Po godzinach",
+                "content": "Poza programowaniem interesuję się astronomią i lotnictwem. Lubię również poznawać nowe technologie i śledzić rozwój branży IT."
             }
         },
         "skills": {
@@ -47,7 +47,7 @@
             "Databases": "Bazy danych",
             "Tools": "Narzędzia i platformy",
             "DataScience": "Data Science",
-            "CMSEcommerce": "CMS & E-commerce",
+            "CMSEcommerce": "CMS i E-commerce",
             "Methodologies": "Metodologie"
         },
         "experience": {
@@ -55,12 +55,12 @@
             "subtitle": "Miejsca pracy, w których zdobywałem doświadczenie zawodowe",
             "items": [
                 {
-                    "date": "Maj 2025 – Obecnie",
+                    "date": "Maj 2025 – obecnie",
                     "role": "Programista PHP",
                     "company": "BigCom Sp. z o.o.",
                     "url": "https://bigcom.pl/",
                     "logo": "/images/logos/bigcom.png",
-                    "description": "Tworzenie i rozwijanie stron internetowych opartych na systemie WordPress. Projektowanie i wdrażanie własnych wtyczek do platformy PrestaShop. Naprawa błędów i optymalizacja istniejących rozwiązań. Aktualizacja i modernizacja stron internetowych zgodnie z najnowszymi standardami. Realizacja projektów stron internetowych na podstawie przygotowanych projektów graficznych w Figmie. Współpraca z zespołem graficznym oraz UX/UI w celu dopasowania funkcjonalności do wizji projektu. Dokumentowanie wykonanych prac i przygotowywanie instrukcji użytkownika.",
+                    "description": "Tworzenie i rozwijanie stron internetowych opartych na WordPressie na podstawie projektów graficznych przygotowanych w Figmie. Rozwijanie i dostosowywanie sklepów internetowych opartych na PrestaShop, w tym tworzenie i modyfikowanie wtyczek. Integracja sklepów internetowych z hurtowniami. Rozwój i utrzymanie sklepów opartych na Zend Framework oraz praca przy sklepie wykorzystującym Laravel. Naprawianie błędów i optymalizacja istniejących rozwiązań.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -69,6 +69,7 @@
                         "jQuery",
                         "PHP",
                         "Zend Framework",
+                        "Laravel",
                         "WordPress",
                         "PrestaShop",
                         "Elementor",
@@ -79,12 +80,12 @@
                     ]
                 },
                 {
-                    "date": "Październik 2022 – Luty 2025",
+                    "date": "Październik 2022 – luty 2025",
                     "role": "Frontend Developer",
                     "company": "Soft-Fusion",
                     "url": "https://softfusion.pl/",
                     "logo": "/images/logos/softfusion.svg",
-                    "description": "Tworzenie projektów w WordPressie na podstawie otrzymanego projektu w Figmie. Tworzenie projektów w WordPressie z użyciem gotowego szablonu.",
+                    "description": "Tworzenie stron internetowych opartych na WordPressie na podstawie projektów graficznych przygotowanych w Figmie. Tworzenie stron internetowych z wykorzystaniem gotowych szablonów WordPress.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -98,12 +99,12 @@
                     ]
                 },
                 {
-                    "date": "Wrzesień 2022",
+                    "date": "Wrzesień 2022 - Wrzesień 2022",
                     "role": "Praktykant",
                     "company": "Soft-Fusion",
                     "url": "https://softfusion.pl/",
                     "logo": "/images/logos/softfusion.svg",
-                    "description": " Wykonywanie stron internetowych w HTML, SASS, JavaScript na podstawie otrzymanego projektu w Figmie. Tworzenie projektów w WordPressie na podstawie otrzymanego projektu w FigmieRozwój aplikacji internetowych.",
+                    "description": "Tworzenie stron internetowych z wykorzystaniem HTML, SASS i JavaScript na podstawie projektów graficznych przygotowanych w Figmie. Tworzenie stron opartych na WordPressie.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -117,12 +118,12 @@
                     ]
                 },
                 {
-                    "date": "Lipiec 2022 – Sierpień 2022",
+                    "date": "Lipiec 2022 – sierpień 2022",
                     "role": "Stażysta",
                     "company": "Soft-Fusion",
                     "url": "https://softfusion.pl/",
                     "logo": "/images/logos/softfusion.svg",
-                    "description": "Wykonywanie stron internetowych w HTML, CSS oraz JavaScript na podstawie otrzymanego projektu w Figmie.",
+                    "description": "Tworzenie stron internetowych z wykorzystaniem HTML, CSS i JavaScript na podstawie projektów graficznych przygotowanych w Figmie.",
                     "technologies": [
                         "HTML",
                         "CSS",
@@ -137,19 +138,19 @@
         },
         "education": {
             "title": "Edukacja",
-            "subtitle": "Szkoły i uczelnie, do których uczęszczałem",
+            "subtitle": "Moje wykształcenie",
             "empty": "Brak informacji o wykształceniu.",
             "items": [
                 {
-                    "date": "Luty 2023 – Wrzesień 2024",
-                    "role": "Magister Inżynier",
+                    "date": "Luty 2023 – wrzesień 2024",
+                    "role": "Magister inżynier",
                     "company": "Uniwersytet Warmińsko-Mazurski w Olsztynie",
                     "url": "https://uwm.edu.pl/",
                     "description": "Ukończyłem studia magisterskie na kierunku Informatyka na Wydziale Matematyki i Informatyki, ze specjalnością Data Science w Praktyce.",
                     "logo": "/images/education/uwm.png"
                 },
                 {
-                    "date": "Październik 2019 – Luty 2023",
+                    "date": "Październik 2019 – luty 2023",
                     "role": "Inżynier",
                     "company": "Uniwersytet Warmińsko-Mazurski w Olsztynie",
                     "url": "https://uwm.edu.pl/",
@@ -157,8 +158,8 @@
                     "logo": "/images/education/uwm.png"
                 },
                 {
-                    "date": "Wrzesień 2016 – Czerwiec 2019",
-                    "role": "Świadectwo ukończenia szkoły średniej",
+                    "date": "Wrzesień 2016 – czerwiec 2019",
+                    "role": "Wykształcenie średnie",
                     "company": "Zespół Szkół nr 3 im. Jana III Sobieskiego w Szczytnie",
                     "url": "http://loszczytno.edu.pl/",
                     "description": "Ukończyłem liceum ogólnokształcące w klasie o profilu matematyczno-fizycznym.",
@@ -168,11 +169,11 @@
         }
     },
     "ProjectsPage": {
-        "error": "Ups! Wygląda na to, że projekty postanowiły zrobić sobie przerwę. Wracaj wkrótce!",
-        "title": "Moje Projekty",
-        "subtitle": " Oto kilka projektów, nad którymi pracowałem",
+        "error": "Ups! Wygląda na to, że projekty postanowiły zrobić sobie przerwę. Wróć wkrótce!",
+        "title": "Moje projekty",
+        "subtitle": "Oto kilka projektów, nad którymi pracowałem",
         "github": "Zobacz na GitHub",
-        "demo": "Zobacz Demo"
+        "demo": "Zobacz demo"
     },
     "ResumePage": {
         "title": "Moje CV",
@@ -183,11 +184,11 @@
         "title": "Kontakt",
         "description": "Masz pytanie? Napisz do mnie — chętnie porozmawiam.",
         "contactform": {
-            "fullname": "Pełne imię i nazwisko",
-            "email": "Adres Email",
+            "fullname": "Imię i nazwisko",
+            "email": "Adres e-mail",
             "subject": "Temat",
             "message": "Treść wiadomości",
-            "button": "Wyślij Wiadomość",
+            "button": "Wyślij wiadomość",
             "sending": "Wysyłanie wiadomości...",
             "success": "Wiadomość została wysłana. Dziękuję za kontakt!",
             "error": "Nie udało się wysłać wiadomości. Spróbuj ponownie."
@@ -195,15 +196,15 @@
         "contactinformation": {
             "title": "Informacje kontaktowe",
             "namesurname": "Imię i nazwisko",
-            "email": "Adres Email",
-            "phone": "Numer Telefonu ",
+            "email": "Adres e-mail",
+            "phone": "Numer telefonu",
             "linkedin": "LinkedIn",
             "github": "GitHub",
             "x": "X"
         }
     },
     "Navbar": {
-        "home": "Strona Główna",
+        "home": "Strona główna",
         "about": "O mnie",
         "projects": "Projekty",
         "resume": "CV",
