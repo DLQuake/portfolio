@@ -191,7 +191,9 @@
             "button": "Send Message",
             "sending": "Sending your message...",
             "success": "Your message has been sent successfully. Thank you for reaching out!",
-            "error": "Failed to send your message. Please try again."
+            "error": "Failed to send your message. Please try again.",
+            "privacyNotice": "Read how your data is processed in the",
+            "privacyLink": "privacy policy"
         },
         "contactinformation": {
             "title": "Contact Information",
@@ -209,5 +211,27 @@
         "projects": "Projects",
         "resume": "Resume",
         "contact": "Contact"
+    },
+    "Footer": {
+        "privacyPolicy": "Privacy policy"
+    },
+    "PrivacyPolicyPage": {
+        "title": "Privacy Policy",
+        "intro": "This Privacy Policy sets out the rules for processing and protecting personal data provided by Users in connection with using the website available at dominiklewczynski.vercel.app.",
+        "adminTitle": "Data Controller",
+        "admin": "The controller of personal data processed through the website is Dominik Lewczyński. For any matters regarding the protection of personal data, you can contact the Controller via email at: {email}.",
+        "dataTitle": "Scope, Purpose, and Legal Basis of Processing",
+        "data": "When using the contact form, the User provides their full name, email address, subject, and message content. This data is processed solely to respond to the submitted inquiry and conduct further correspondence. Technical data (such as IP address, browser information, and server logs) may also be processed to ensure website stability and security. Providing data in the contact form is voluntary, though necessary to send a message and receive a reply.",
+        "basis": "The legal basis for processing is the Controller's legitimate interest (Article 6(1)(f) of the GDPR), consisting of communicating with individuals reaching out via the website and ensuring its proper operation and security.",
+        "recipientsTitle": "Data Recipients and Third-Party Services",
+        "recipients": "Users' personal data may be entrusted to trusted service providers used to host the website and handle communication: Vercel Inc. (hosting and network infrastructure), EmailJS (technical service used to transmit messages from the contact form to the Controller's inbox), and Google (Gmail – email service used to receive and send correspondence). Where data is transferred outside the European Economic Area (including to the United States), appropriate safeguards under the GDPR (such as Standard Contractual Clauses or the EU-U.S. Data Privacy Framework) apply.",
+        "retentionTitle": "Data Retention Period",
+        "retention": "Personal data submitted via the contact form is stored for the period necessary to handle the inquiry and conclude the correspondence. Thereafter, data may be retained for the period required to establish, exercise, or defend against potential legal claims, or until a valid objection to processing is raised.",
+        "rightsTitle": "Your Rights",
+        "rights": "You have the right to access your personal data and obtain a copy thereof, rectify (correct) inaccurate data, erase data ('right to be forgotten'), restrict data processing, object to processing based on the Controller's legitimate interest, and lodge a complaint with a supervisory authority (in Poland: the President of the Personal Data Protection Office – UODO).",
+        "cookiesTitle": "Cookies and Browser Local Storage",
+        "cookies": "The website does not use cookies for advertising, marketing, or tracking User activity. It may only use technical mechanisms strictly necessary for its proper functioning (such as saving the selected interface language in the browser's localStorage or essential technical mechanisms provided by the hosting platform). Users can manage or clear cookies and local storage at any time through their web browser settings.",
+        "updated": "Last updated: December 14, 2026",
+        "emailjsLinks": "EmailJS documents:"
     }
 }

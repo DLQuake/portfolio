@@ -13,6 +13,10 @@
 	opacity: 0.6;
 }
 
+.footer-privacy-link {
+	font-size: 0.9rem;
+}
+
 @media screen and (max-width: 768px) {
 	.has-text-centered-mobile {
 		text-align: center;

@@ -191,7 +191,9 @@
             "button": "Wyślij wiadomość",
             "sending": "Wysyłanie wiadomości...",
             "success": "Wiadomość została wysłana. Dziękuję za kontakt!",
-            "error": "Nie udało się wysłać wiadomości. Spróbuj ponownie."
+            "error": "Nie udało się wysłać wiadomości. Spróbuj ponownie.",
+            "privacyNotice": "Informacje o przetwarzaniu danych znajdziesz w",
+            "privacyLink": "polityce prywatności"
         },
         "contactinformation": {
             "title": "Informacje kontaktowe",
@@ -209,5 +211,27 @@
         "projects": "Projekty",
         "resume": "CV",
         "contact": "Kontakt"
+    },
+    "Footer": {
+        "privacyPolicy": "Polityka prywatności"
+    },
+    "PrivacyPolicyPage": {
+        "title": "Polityka prywatności",
+        "intro": "Niniejsza Polityka prywatności określa zasady przetwarzania i ochrony danych osobowych przekazywanych przez Użytkowników w związku z korzystaniem ze strony internetowej dostępnej pod adresem dominiklewczynski.vercel.app.",
+        "adminTitle": "Administrator danych osobowych",
+        "admin": "Administratorem danych osobowych Użytkowników serwisu jest Dominik Lewczyński. W sprawach związanych z ochroną danych osobowych można skontaktować się z Administratorem drogą elektroniczną pod adresem e-mail: {email}.",
+        "dataTitle": "Zakres, cele i podstawy prawne przetwarzania",
+        "data": "Podczas korzystania z formularza kontaktowego Użytkownik podaje swoje imię i nazwisko, adres e-mail, temat oraz treść wiadomości. Dane te są przetwarzane wyłącznie w celu udzielenia odpowiedzi na przesłane zapytanie i prowadzenia dalszej korespondencji. Przetwarzane mogą być również dane techniczne (takie jak adres IP, informacje o przeglądarce oraz logi serwera) w celu zapewnienia stabilności i bezpieczeństwa strony. Podanie danych w formularzu kontaktowym jest dobrowolne, jednak niezbędne do przesłania wiadomości i uzyskania odpowiedzi.",
+        "basis": "Podstawą prawną przetwarzania jest prawnie uzasadniony interes Administratora (art. 6 ust. 1 lit. f RODO), polegający na komunikacji z osobami kontaktującymi się za pośrednictwem serwisu oraz zapewnieniu jego prawidłowego działania i bezpieczeństwa.",
+        "recipientsTitle": "Odbiorcy danych i podmioty przetwarzające",
+        "recipients": "Dane osobowe Użytkowników mogą być powierzane zaufanym podmiotom zewnętrznym, z których usług Administrator korzysta w celu utrzymania strony oraz obsługi komunikacji: Vercel Inc. (dostawca usług hostingu i infrastruktury sieciowej), EmailJS (dostawca narzędzia technicznego pośredniczącego w przesyłaniu wiadomości z formularza kontaktowego na skrzynkę pocztową Administratora) oraz Google (Gmail – dostawca usługi poczty elektronicznej wykorzystywanej do odbierania i wysyłania korespondencji). W związku z korzystaniem z tych narzędzi dane mogą być przekazywane poza Europejski Obszar Gospodarczy (m.in. do USA) z zastosowaniem mechanizmów ochrony przewidzianych przez RODO (np. standardowych klauzul umownych lub programu EU-U.S. Data Privacy Framework).",
+        "retentionTitle": "Okres przechowywania danych",
+        "retention": "Dane osobowe przekazane za pośrednictwem formularza kontaktowego są przechowywane przez czas niezbędny do obsługi zapytania i zakończenia korespondencji. Po tym okresie dane mogą być przechowywane przez czas niezbędny do ustalenia, dochodzenia lub obrony przed ewentualnymi roszczeniami, bądź do momentu wniesienia skutecznego sprzeciwu wobec ich przetwarzania.",
+        "rightsTitle": "Prawa Użytkownika",
+        "rights": "W związku z przetwarzaniem danych osobowych Użytkownikowi przysługuje prawo dostępu do treści swoich danych oraz otrzymania ich kopii, sprostowania (poprawiania) danych, usunięcia danych („prawo do bycia zapomnianym”), ograniczenia przetwarzania, wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie Administratora oraz wniesienia skargi do organu nadzorczego – Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa).",
+        "cookiesTitle": "Pliki cookies i pamięć lokalna przeglądarki",
+        "cookies": "Serwis nie wykorzystuje plików cookies w celach reklamowych, marketingowych ani do śledzenia aktywności Użytkowników. Może korzystać wyłącznie z mechanizmów technicznych niezbędnych do jego prawidłowego funkcjonowania (np. zapisywanie wybranego języka interfejsu w pamięci lokalnej przeglądarki localStorage lub podstawowe mechanizmy techniczne dostawcy hostingu). Użytkownik może w każdej chwili zmienić ustawienia swojej przeglądarki w zakresie obsługi plików cookies i pamięci lokalnej.",
+        "updated": "Ostatnia aktualizacja: 14 grudnia 2026 r.",
+        "emailjsLinks": "Dokumenty EmailJS:"
     }
 }

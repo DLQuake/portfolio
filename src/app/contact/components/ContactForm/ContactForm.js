@@ -8,6 +8,7 @@ import {
     FaComment,
 } from "react-icons/fa";
 import { useTranslations } from "next-intl";
+import Link from "next/link";
 import FormField from "../FormField/FormField";
 import SubmitButton from "../SubmitButton/SubmitButton";
 
@@ -95,6 +96,8 @@ const ContactForm = () => {
                     {status === "error" && t("contactform.error")}
                 </div>
             )}
+
+            <p className="is-size-6 mb-3">{t("contactform.privacyNotice")} <Link href="/privacy-policy">{t("contactform.privacyLink")}</Link>.</p>
 
             <SubmitButton
                 text={t("contactform.button")}

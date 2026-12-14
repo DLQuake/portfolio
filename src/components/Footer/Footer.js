@@ -1,8 +1,11 @@
 import { FaEnvelope } from 'react-icons/fa';
 import { FaGithub, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
 import './Footer.css';
+import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 
 const Footer = () => {
+    const t = useTranslations('Footer');
 
     const startYear = process.env.NEXT_PUBLIC_START_YEAR;
     const currentYear = new Date().getFullYear();
@@ -11,7 +14,9 @@ const Footer = () => {
         <footer className="footer">
             <div className="container">
                 <div className="columns is-vcentered">
-                    <div className="column has-text-left has-text-centered-mobile"></div>
+                    <div className="column has-text-left has-text-centered-mobile">
+                        <Link href="/privacy-policy" className="navbar-item footer-privacy-link">{t('privacyPolicy')}</Link>
+                    </div>
 
                     <div className="column has-text-centered">
                         <p>
